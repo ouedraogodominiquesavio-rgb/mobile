@@ -1,0 +1,41 @@
+name: saveurs_du_faso_final
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Syntaxe plus standard pour la compatibilité
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ✅ Les paquets ci-dessous doivent être alignés sur "flutter:" (2 espaces)
+  url_launcher: ^6.3.0
+  provider: ^6.1.5+1
+  easy_localization: ^3.0.7
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^3.0.0
+
+# ✅ Configuration des icônes (0 espace au début de la ligne)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/Saveur-du-faso.jpeg"
+  adaptive_icon_background: "#FFFFFF"
+
+flutter:
+  uses-material-design: true
+
+  # ✅ Section assets
+  assets:
+    - assets/images/
+    - assets/translations/
+    - assets/Saveur-du-faso.jpeg

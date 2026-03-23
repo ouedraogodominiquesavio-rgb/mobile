@@ -1,0 +1,16 @@
+{
+  "app_title": "Saveurs du Faso",
+  "menu_favorites": "Mes Favoris",
+  "menu_starters": "Entrées",
+  "menu_main": "Plats Principaux",
+  "menu_desserts": "Desserts",
+  "settings": "Paramètres",
+  "designer": "Concepteur",
+  "designer_subtitle": "Développeur Fullstack",
+  "search_hint": "Rechercher une recette...",
+  "no_results": "Aucune recette trouvée.",
+  "close": "Fermer",
+  "health_benefit_title": "Atout Santé :",
+  "ingredients_label": "🛒 Ingrédients",
+  "preparation_label": "👨‍🍳 Étapes de Préparation"
+}

@@ -1,0 +1,16 @@
+{
+  "app_title": "Faso Flavors",
+  "menu_favorites": "My Favorites",
+  "menu_starters": "Starters",
+  "menu_main": "Main Dishes",
+  "menu_desserts": "Desserts",
+  "settings": "Settings",
+  "designer": "Designer",
+  "designer_subtitle": "Fullstack Developer",
+  "search_hint": "Search recipes...",
+  "no_results": "No recipes found.",
+  "close": "Close",
+  "health_benefit_title": "Health Benefit:",
+  "ingredients_label": "🛒 Ingredients",
+  "preparation_label": "👨‍🍳 Preparation Steps"
+}
