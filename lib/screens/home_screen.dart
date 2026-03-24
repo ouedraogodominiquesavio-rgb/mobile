@@ -46,7 +46,7 @@ class _HomeScreenState extends State<HomeScreen> {
             const CircleAvatar(
               radius: 50,
               backgroundColor: Colors.pink,
-              child: Icon(Icons.person, size: 50, color: Colors.white),
+              backgroundImage: AssetImage('assets/savio.jpeg'),
             ),
             const SizedBox(height: 15),
             const Text(
@@ -54,7 +54,7 @@ class _HomeScreenState extends State<HomeScreen> {
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
             ),
             Text(
-              "designer_subtitle".tr(), // ✅ Traduit : "Développeur Fullstack"
+              "designer_subtitle".tr(), // ✅ Traduit : "Développeur Flutter"
               style: const TextStyle(color: Colors.grey, fontSize: 14),
               textAlign: TextAlign.center,
             ),
@@ -66,12 +66,13 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             ListTile(
               leading: const Icon(Icons.email, color: Colors.blue),
-              title: const Text("contact@fasodev.com"),
+              title: const Text("saveurdufaso@gmail.com"),
               onTap: () => _launchURL("mailto:ouedraogodominiquesavio@gmail.com"),
             ),
             ListTile(
               leading: const Icon(Icons.location_on, color: Colors.red),
-              title: Text("ouaga_burkina".tr()), // ✅ Traduit : "Ouagadougou, Burkina Faso"
+              title: Text("ouagadougou_burkina-faso, "
+                  "Un étudiant de l'université Thomas Sankara en licence trois informatique".tr()), // ✅ Traduit : "Ouagadougou, Burkina Faso"
               onTap: () {},
             ),
           ],
